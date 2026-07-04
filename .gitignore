@@ -1,0 +1,11 @@
+# Python caches
+__pycache__/
+
+# Virtual environment
+.rag_venv/
+
+# Local data and Vector DB files
+data/
+
+# Jupyter Notebook checkpoints and scratchpads
+script.ipynb
